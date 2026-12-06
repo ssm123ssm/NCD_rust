@@ -14,12 +14,12 @@ IMMR_code,Disease,live_17-49,live_50-69,live_70+,live_NA,live_Total,year
 062,"Melanoma and other malignant neoplasm of skin (C43,C44)",141,211,112,1,477,2004
 063,"Malignant neoplasm of masothelial and soft  tissue (C45,C49)",192,191,46,0,504,2004
 064,Malignant neoplasm of breast (C50),2099,2404,462,28,5018,2004
-065,Malignant neoplasm of cervix uteri (C53),NA,NA,NA,NA,NA,2004
-066,Malignant neoplasm of other and unspecified parts of uterus,NA,NA,NA,NA,NA,2004
-067,Malignant neoplasm of placenta (C58),NA,NA,NA,NA,NA,2004
-068,"Malignant neoplasm of female genital organs (C51,C52,C56,C57",NA,NA,NA,NA,NA,2004
-069,Malignant neoplasm of prostate (C61),NA,NA,NA,NA,NA,2004
-070,"Malignant neoplasm of other male genital organs (C60,C62,C63",NA,NA,NA,NA,NA,2004
+065,Malignant neoplasm of cervix uteri (C53),776,1486,374,16,2656,2004
+066,Malignant neoplasm of other and unspecified parts of uterus,123,305,52,2,483,2004
+067,Malignant neoplasm of placenta (C58),277,23,5,1,306,2004
+068,"Malignant neoplasm of female genital organs (C51,C52,C56,C57",1452,1925,296,13,3739,2004
+069,Malignant neoplasm of prostate (C61),33,399,551,5,991,2004
+070,"Malignant neoplasm of other male genital organs (C60,C62,C63",141,132,88,25,403,2004
 071,Malignant neoplasm of bladder (C67),137,516,242,8,906,2004
 072,Malignant neoplasm of other parts of the urinary tract (C64-,94,141,46,3,390,2004
 073,Malignant neoplasm of eye and adnexa (C69),19,14,6,0,175,2004
@@ -324,12 +324,12 @@ IMMR_code,Disease,live_17-49,live_50-69,live_70+,live_NA,live_Total,year
 062,"Melanoma and other malignant neoplasm of skin (C43,C44)",159,253,103,0,534,2005
 063,"Malignant neoplasm of masothelial and soft  tissue (C45,C49)",246,187,48,0,606,2005
 064,Malignant neoplasm of breast (C50),2081,2504,419,38,5053,2005
-065,Malignant neoplasm of cervix uteri (C53),NA,NA,NA,NA,NA,2005
-066,Malignant neoplasm of other and unspecified parts of uterus,NA,NA,NA,NA,NA,2005
-067,Malignant neoplasm of placenta (C58),NA,NA,NA,NA,NA,2005
-068,"Malignant neoplasm of female genital organs (C51,C52,C56,C57",NA,NA,NA,NA,NA,2005
-069,Malignant neoplasm of prostate (C61),NA,NA,NA,NA,NA,2005
-070,"Malignant neoplasm of other male genital organs (C60,C62,C63",NA,NA,NA,NA,NA,2005
+065,Malignant neoplasm of cervix uteri (C53),819,1523,392,2,2747,2005
+066,Malignant neoplasm of other and unspecified parts of uterus,153,295,67,1,520,2005
+067,Malignant neoplasm of placenta (C58),252,20,5,1,285,2005
+068,"Malignant neoplasm of female genital organs (C51,C52,C56,C57",1191,1737,267,17,3285,2005
+069,Malignant neoplasm of prostate (C61),47,517,634,4,1203,2005
+070,"Malignant neoplasm of other male genital organs (C60,C62,C63",132,137,67,11,364,2005
 071,Malignant neoplasm of bladder (C67),138,445,281,1,875,2005
 072,Malignant neoplasm of other parts of the urinary tract (C64-,104,189,28,6,402,2005
 073,Malignant neoplasm of eye and adnexa (C69),30,20,10,0,246,2005
@@ -355,12 +355,12 @@ IMMR_code,Disease,live_17-49,live_50-69,live_70+,live_NA,live_Total,year
 062,"Melanoma and other malignant neoplasm of skin (C43,C44)",128,222,101,0,468,2006
 063,"Malignant neoplasm of masothelial and soft  tissue (C45,C49)",243,209,76,0,612,2006
 064,Malignant neoplasm of breast (C50),2199,3010,422,7,5650,2006
-065,Malignant neoplasm of cervix uteri (C53),NA,NA,NA,NA,NA,2006
-066,"Malignant neoplasm of other and unspecified parts of uterus (C54,C55)",NA,NA,NA,NA,NA,2006
-067,Malignant neoplasm of placenta (C58),NA,NA,NA,NA,NA,2006
-068,"Malignant neoplasm of female genital organs (C51,C52,C56,C57)",NA,NA,NA,NA,NA,2006
-069,Malignant neoplasm of prostate (C61),NA,NA,NA,NA,NA,2006
-070,"Malignant neoplasm of other male genital organs (C60,C62,C63)",NA,NA,NA,NA,NA,2006
+065,Malignant neoplasm of cervix uteri (C53),917,1672,474,8,3080,2006
+066,"Malignant neoplasm of other and unspecified parts of uterus (C54,C55)",138,294,63,0,498,2006
+067,Malignant neoplasm of placenta (C58),250,32,0,3,291,2006
+068,"Malignant neoplasm of female genital organs (C51,C52,C56,C57)",1343,1894,365,18,3682,2006
+069,Malignant neoplasm of prostate (C61),54,532,681,3,1270,2006
+070,"Malignant neoplasm of other male genital organs (C60,C62,C63)",232,149,56,1,445,2006
 071,Malignant neoplasm of bladder (C67),250,719,407,10,1389,2006
 072,"Malignant neoplasm of other parts of the urinary tract (C64-C66,C68)",57,163,27,1,385,2006
 073,Malignant neoplasm of eye and adnexa (C69),19,20,8,0,297,2006
@@ -479,12 +479,12 @@ IMMR_code,Disease,live_17-49,live_50-69,live_70+,live_NA,live_Total,year
 062,"Melanoma and other malignant neoplasm of skin (C43,C44)",149,269,109,0,535,2010
 063,"Malignant neoplasm of masothelial and soft  tissue (C45,C49)",307,288,70,0,867,2010
 064,Malignant neoplasm of breast (C50),3598,4834,667,10,9118,2010
-065,Malignant neoplasm of cervix uteri (C53),NA,NA,NA,NA,NA,2010
-066,"Malignant neoplasm of other and unspecified parts of uterus (C54,C55)",NA,NA,NA,NA,NA,2010
-067,Malignant neoplasm of placenta (C58),NA,NA,NA,NA,NA,2010
-068,"Malignant neoplasm of female genital organs (C51,C52,C56,C57)",NA,NA,NA,NA,NA,2010
-069,Malignant neoplasm of prostate (C61),NA,NA,NA,NA,NA,2010
-070,"Malignant neoplasm of other male genital organs (C60,C62,C63)",NA,NA,NA,NA,NA,2010
+065,Malignant neoplasm of cervix uteri (C53),876,2006,414,3,3300,2010
+066,"Malignant neoplasm of other and unspecified parts of uterus (C54,C55)",221,688,118,2,1039,2010
+067,Malignant neoplasm of placenta (C58),70,86,6,0,163,2010
+068,"Malignant neoplasm of female genital organs (C51,C52,C56,C57)",1736,3166,556,5,5504,2010
+069,Malignant neoplasm of prostate (C61),31,687,772,0,1491,2010
+070,"Malignant neoplasm of other male genital organs (C60,C62,C63)",197,180,63,7,474,2010
 071,Malignant neoplasm of bladder (C67),232,1007,647,0,1897,2010
 072,"Malignant neoplasm of other parts of the urinary tract (C64-C66,C68)",118,300,87,1,645,2010
 073,Malignant neoplasm of eye and adnexa (C69),22,16,6,0,473,2010
